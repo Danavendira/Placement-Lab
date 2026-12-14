@@ -1,0 +1,21 @@
+#include<stdio.h>
+int main()
+{
+    int a,b,c,d,e,total;
+    float avg;
+    printf("Enter Tamil Mark: ",a);
+    scanf("%d",&a);
+    printf("Enter English Mark: ",b);
+    scanf("%d",&b);
+    printf("Enter Maths Mark: ",c);
+    scanf("%d",&c);
+    printf("Enter Science Mark: ",d);
+    scanf("%d",&d);
+    printf("Enter Social Mark: ",e);
+    scanf("%d",&e);
+    total=a+b+c+d+e;
+    printf("Total = %d\n",total);
+    avg=total/5;
+    printf("Average = %.2f\n",avg);
+    return 0;
+}
